@@ -3,7 +3,8 @@
 // JTDC Tourism Assistant
 // Frontend API and response rendering
 
-const API_URL = "http://127.0.0.1:8000/api/chat";
+// YAHAN APNA RENDER URL LIKHEIN (YOUR-APP ko badlein)
+const API_URL = "https://https://digital-tourism-visitor-support.onrender.com/api/chat";
 
 const chatLauncher = document.getElementById("chatLauncher");
 const chatWidget = document.getElementById("chatWidget");
@@ -250,8 +251,8 @@ async function sendMessage(message) {
         showTyping(false);
 
         addBotMessage(
-            "Unable to connect to the local JTDC Tourism " +
-            "Assistant. Please check whether FastAPI is running."
+            "Unable to connect to the assistant right now. " +
+            "Please try again in a minute."
         );
 
     } finally {
