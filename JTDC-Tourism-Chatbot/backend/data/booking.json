@@ -1,0 +1,36 @@
+{
+  "hotel_booking": {
+    "title": "JTDC Hotel Booking",
+    "steps": [
+      "Create an account or sign in on the official JTDC website.",
+      "Go to the Hotel section or browse hotels from the homepage.",
+      "Select the preferred hotel.",
+      "Click Check Availability and select the required dates.",
+      "If rooms are available, click Book Now.",
+      "Fill in the required booking details and select the room.",
+      "Complete the payment using an available payment method.",
+      "After successful payment, download or print the booking confirmation.",
+      "Carry the booking confirmation and a valid ID proof when visiting the hotel."
+    ],
+    "account_required": true,
+    "registration_verification": [
+      "Email OTP",
+      "Mobile OTP"
+    ],
+    "payment_methods": [
+      "Debit Card",
+      "Credit Card",
+      "UPI"
+    ],
+    "live_availability_integrated": false,
+    "live_booking_integrated": false,
+    "payment_integrated": false,
+    "notes": [
+      "Bookings are subject to availability.",
+      "The chatbot prototype does not check live room availability.",
+      "The chatbot prototype does not accept payments.",
+      "Current availability and the applicable booking amount should be confirmed through the official JTDC booking system."
+    ],
+    "source": "JTDC official website"
+  }
+}

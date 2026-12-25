@@ -1,0 +1,136 @@
+{
+  "hotels": [
+    {
+      "name": "Birsa Vihar, Ranchi",
+      "district": "Ranchi",
+      "rooms": 29,
+      "price_min": 2000,
+      "price_max": 3800,
+      "facilities": ["Wash room", "Parking"],
+      "phone": "7632987037",
+      "source": "JTDC official website",
+      "price_note": "Published price range. Exact rate may depend on booking details."
+    },
+    {
+      "name": "Paryatan Vihar, Khunti",
+      "district": "Khunti",
+      "rooms": 32,
+      "price_min": 1800,
+      "price_max": 2000,
+      "facilities": ["Wash room", "Parking"],
+      "phone": "9102403879",
+      "source": "JTDC official website",
+      "price_note": "Published price range. Exact rate may depend on booking details."
+    },
+    {
+      "name": "Prabhat Vihar Deluxe, Netarhat",
+      "district": "Latehar",
+      "rooms": 24,
+      "price_min": 3000,
+      "price_max": 5500,
+      "facilities": ["Wash room", "Parking"],
+      "phone": "9102403883",
+      "source": "JTDC official website",
+      "price_note": "Published price range. Exact rate may depend on booking details."
+    },
+    {
+      "name": "Paryatan Vihar, Netarhat",
+      "district": "Latehar",
+      "rooms": 32,
+      "price_min": 2000,
+      "price_max": 3000,
+      "facilities": ["Wash room", "Parking"],
+      "phone": "9905673007",
+      "source": "JTDC official website",
+      "price_note": "Published price range. Exact rate may depend on booking details."
+    },
+    {
+      "name": "Sarovar Vihar, Patratu Lake Resort",
+      "district": "Ramgarh",
+      "rooms": 20,
+      "price_min": 2300,
+      "price_max": 6750,
+      "facilities": ["Wash room", "Parking"],
+      "phone": "9905900149",
+      "source": "JTDC official website",
+      "price_note": "Published price range. Exact rate may depend on booking details."
+    },
+    {
+      "name": "Paryatan Vihar Patratu",
+      "district": "Ramgarh",
+      "rooms": 20,
+      "price_min": 3500,
+      "price_max": 7000,
+      "facilities": ["Wash room", "Parking"],
+      "phone": "9905900149",
+      "source": "JTDC official website",
+      "price_note": "Published price range. Exact rate may depend on booking details."
+    },
+    {
+      "name": "Van Vihar, Betla",
+      "district": "Latehar",
+      "rooms": 25,
+      "price_min": 1600,
+      "price_max": 3500,
+      "facilities": ["Wash room", "Parking"],
+      "phone": "9102403882",
+      "source": "JTDC official website",
+      "price_note": "Published price range. Exact rate may depend on booking details."
+    },
+    {
+      "name": "Natraj Vihar, Deoghar",
+      "district": "Deoghar",
+      "rooms": 15,
+      "price_min": 1000,
+      "price_max": 2000,
+      "facilities": ["Wash room", "Parking"],
+      "phone": "9102403877",
+      "source": "JTDC official website",
+      "price_note": "Published price range. Exact rate may depend on booking details."
+    },
+    {
+      "name": "Baidyanath Vihar, Deoghar",
+      "district": "Deoghar",
+      "rooms": 23,
+      "price_min": 300,
+      "price_max": 750,
+      "facilities": ["Wash room", "Parking"],
+      "phone": "7091591307",
+      "source": "JTDC official website",
+      "price_note": "Published price range. Exact rate may depend on booking details."
+    },
+    {
+      "name": "Ratan Vihar, Dhanbad",
+      "district": "Dhanbad",
+      "rooms": 16,
+      "price_min": 700,
+      "price_max": 3000,
+      "facilities": ["Wash room", "Parking"],
+      "phone": "9102403878",
+      "source": "JTDC official website",
+      "price_note": "Published price range. Exact rate may depend on booking details."
+    },
+    {
+      "name": "Basuki Vihar, Basukinath",
+      "district": "Dumka",
+      "rooms": 11,
+      "price_min": 800,
+      "price_max": 1200,
+      "facilities": ["Wash room", "Parking"],
+      "phone": "9102403876",
+      "source": "JTDC official website",
+      "price_note": "Published price range. Exact rate may depend on booking details."
+    },
+    {
+      "name": "Margiya Suvidha Kendra Bagodar, Giridih",
+      "district": "Giridih",
+      "rooms": 10,
+      "price_min": 800,
+      "price_max": 1500,
+      "facilities": ["Wash room", "Parking"],
+      "phone": "7667985568",
+      "source": "JTDC official website",
+      "price_note": "Published price range. Exact rate may depend on booking details."
+    }
+  ]
+}

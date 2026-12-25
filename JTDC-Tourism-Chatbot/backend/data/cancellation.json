@@ -1,0 +1,68 @@
+{
+  "cancellation_policy": {
+    "booking_modification": {
+      "available": true,
+      "eligibility": "Only for bookings with a duration of more than 1 day.",
+      "description": "Guests can shorten their stay by changing the check-in and check-out dates.",
+      "restrictions": [
+        "A booking can be modified only once.",
+        "After Booking Modification, Partial Room Cancellation cannot be used for the same booking.",
+        "Full Cancellation can still be used subject to the applicable cancellation policy."
+      ]
+    },
+
+    "partial_room_cancellation": {
+      "available": true,
+      "eligibility": "Only for bookings containing more than 1 room.",
+      "description": "Specific rooms can be cancelled while other rooms remain active.",
+      "restrictions": [
+        "After Partial Room Cancellation is initiated, Booking Modification cannot be used for the remaining rooms."
+      ]
+    },
+
+    "full_cancellation": {
+      "available": true,
+      "description": "Guests can cancel the entire active booking before the no-cancellation window.",
+      "no_cancellation_window": "Less than 2 days before check-in."
+    },
+
+    "deduction_policy": [
+      {
+        "cancellation_window": "15 or more days before check-in",
+        "deduction_percent": 20
+      },
+      {
+        "cancellation_window": "7 to 14 days before check-in",
+        "deduction_percent": 30
+      },
+      {
+        "cancellation_window": "2 to 6 days before check-in",
+        "deduction_percent": 50
+      },
+      {
+        "cancellation_window": "Less than 2 days before check-in",
+        "deduction_percent": 100,
+        "refund": "No refund"
+      }
+    ],
+
+    "refund": {
+      "method": "Original payment method used during booking.",
+      "typical_processing_time": "7-10 working days",
+      "no_refund_cases": [
+        "No-show",
+        "Early check-out unless processed as a valid Booking Modification"
+      ]
+    },
+
+    "prototype_limitations": [
+      "The chatbot does not cancel bookings.",
+      "The chatbot does not modify bookings.",
+      "The chatbot does not calculate or issue an actual refund.",
+      "The chatbot does not check live refund status.",
+      "Cancellation and refund transactions must be completed through the official JTDC system."
+    ],
+
+    "source": "JTDC official website - Cancellation & Refund Policy"
+  }
+}

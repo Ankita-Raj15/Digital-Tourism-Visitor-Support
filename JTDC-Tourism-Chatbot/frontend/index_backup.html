@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Jharkhand Tourism Assistant</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+</head>
+
+
+<body>
+
+    <!-- ==================================================
+         DEMO TOURISM WEBSITE
+    =================================================== -->
+
+    <div
+        id="home"
+        class="demo-page"
+    >
+
+        <!-- HEADER -->
+
+        <header class="demo-header">
+
+            <div class="brand">
+
+                <div class="brand-mark">
+                    JH
+                </div>
+
+                <div>
+
+                    <h1>
+                        Jharkhand Tourism
+                    </h1>
+
+                    <p>
+                        Explore. Experience. Discover.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- NAVIGATION -->
+
+            <nav>
+
+                <a
+                    href="#home"
+                    id="navHome"
+                >
+                    Home
+                </a>
+
+                <a
+                    href="#"
+                    id="navDestinations"
+                >
+                    Destinations
+                </a>
+
+                <a
+                    href="#"
+                    id="navHotels"
+                >
+                    Hotels
+                </a>
+
+                <a
+                    href="#"
+                    id="navExperiences"
+                >
+                    Experiences
+                </a>
+
+                <a
+                    href="#"
+                    id="navContact"
+                >
+                    Contact
+                </a>
+
+            </nav>
+
+        </header>
+
+
+        <!-- ==================================================
+             HERO
+        =================================================== -->
+
+        <main class="demo-content">
+
+            <section class="hero">
+
+                <div class="hero-content">
+
+                    <span class="eyebrow">
+                        Discover Jharkhand
+                    </span>
+
+
+                    <h2>
+                        Nature, culture and unforgettable journeys
+                    </h2>
+
+
+                    <p>
+                        Explore verified JTDC hotel information,
+                        booking guidance, cancellation and refund
+                        information through the Jharkhand Tourism
+                        digital assistant prototype.
+                    </p>
+
+
+                    <button
+                        type="button"
+                        class="explore-button"
+                        id="exploreJharkhand"
+                    >
+                        Explore Jharkhand
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- ==================================================
+         FLOATING CHAT BUTTON
+    =================================================== -->
+
+    <button
+        id="chatLauncher"
+        class="chat-launcher"
+        type="button"
+        aria-label="Open Jharkhand Tourism Assistant"
+    >
+
+        <span class="chat-icon">
+            ðŸ’¬
+        </span>
+
+    </button>
+
+
+    <!-- ==================================================
+         CHATBOT WINDOW
+    =================================================== -->
+
+    <section
+        id="chatWidget"
+        class="chat-widget"
+        aria-label="Jharkhand Tourism Assistant"
+    >
+
+
+        <!-- CHAT HEADER -->
+
+        <header class="chat-header">
+
+            <div class="assistant-identity">
+
+                <div class="assistant-avatar">
+                    JH
+                </div>
+
+
+                <div>
+
+                    <h2>
+                        Jharkhand Tourism Assistant
+                    </h2>
+
+
+                    <div class="status">
+
+                        <span class="status-dot"></span>
+
+                        Digital Travel Assistant
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <button
+                id="closeChat"
+                class="icon-button"
+                type="button"
+                aria-label="Close chat"
+            >
+                Ã—
+            </button>
+
+        </header>
+
+
+        <!-- ==================================================
+             PROTOTYPE NOTICE
+        =================================================== -->
+
+        <div class="prototype-notice">
+            Prototype for demonstration Â· Information from verified JTDC sources
+        </div>
+
+
+        <!-- ==================================================
+             CHAT MESSAGES
+        =================================================== -->
+
+        <div
+            id="chatMessages"
+            class="chat-messages"
+            aria-live="polite"
+        >
+
+
+            <!-- INITIAL BOT MESSAGE -->
+
+            <div class="message-row bot-row">
+
+                <div class="small-avatar">
+                    JH
+                </div>
+
+
+                <div class="message bot-message">
+
+                    <p class="hello">
+                        Johar! ðŸ‘‹
+                    </p>
+
+
+                    <p>
+                        Welcome to the Jharkhand Tourism Assistant.
+                    </p>
+
+
+                    <p>
+                        I can help with verified JTDC hotel
+                        information, hotel booking guidance,
+                        cancellation and refund information,
+                        and official JTDC contact information.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- ==================================================
+                 QUICK ACTIONS
+            =================================================== -->
+
+            <div
+                id="quickActions"
+                class="quick-actions"
+            >
+
+                <button
+                    type="button"
+                    class="quick-action"
+                    data-question="Show JTDC hotels"
+                >
+
+                    <span>
+                        ðŸ¨
+                    </span>
+
+                    <span>
+                        Explore JTDC Hotels
+                    </span>
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="quick-action"
+                    data-question="How do I book a hotel?"
+                >
+
+                    <span>
+                        ðŸ›Žï¸
+                    </span>
+
+                    <span>
+                        Hotel Booking
+                    </span>
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="quick-action"
+                    data-question="What is the cancellation policy?"
+                >
+
+                    <span>
+                        â†©ï¸
+                    </span>
+
+                    <span>
+                        Cancellation & Refund
+                    </span>
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="quick-action"
+                    data-question="Contact JTDC"
+                >
+
+                    <span>
+                        â˜Žï¸
+                    </span>
+
+                    <span>
+                        Contact JTDC
+                    </span>
+
+                </button>
+
+            </div>
+
+
+            <!-- ==================================================
+                 SAMPLE QUESTION
+            =================================================== -->
+
+            <div class="assistant-hint">
+
+                You can also ask:
+
+                <button
+                    type="button"
+                    class="text-suggestion"
+                    data-question="Birsa Vihar me kitne rooms hai aur kya price hai?"
+                >
+                    â€œBirsa Vihar me kitne rooms hai aur kya price hai?â€
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- ==================================================
+             TYPING INDICATOR
+        =================================================== -->
+
+        <div
+            id="typingIndicator"
+            class="typing-indicator hidden"
+        >
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </div>
+
+
+        <!-- ==================================================
+             CHAT INPUT
+        =================================================== -->
+
+        <footer class="chat-footer">
+
+            <form
+                id="chatForm"
+                class="chat-form"
+            >
+
+                <input
+                    id="messageInput"
+                    type="text"
+                    autocomplete="off"
+                    maxlength="500"
+                    placeholder="Ask about JTDC hotels, booking..."
+                    aria-label="Ask Jharkhand Tourism Assistant"
+                >
+
+
+                <button
+                    id="sendButton"
+                    class="send-button"
+                    type="submit"
+                    aria-label="Send message"
+                >
+                    âž¤
+                </button>
+
+            </form>
+
+
+            <p class="chat-disclaimer">
+                Prototype assistant Â· Live booking and availability are not integrated.
+            </p>
+
+        </footer>
+
+    </section>
+
+
+    <!-- ==================================================
+         JAVASCRIPT
+    =================================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

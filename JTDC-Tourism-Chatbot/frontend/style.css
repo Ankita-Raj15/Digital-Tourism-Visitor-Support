@@ -1,0 +1,2104 @@
+/* =========================================================
+   JTDC TOURISM ASSISTANT - COMPLETE PROTOTYPE STYLESHEET
+   ========================================================= */
+
+
+/* ---------------------------------------------------------
+   RESET + VARIABLES
+--------------------------------------------------------- */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --green-dark: #123d2d;
+    --green: #196b49;
+    --green-mid: #2a7b5a;
+    --green-light: #e8f4ee;
+
+    --accent: #e7a523;
+    --accent-light: #fff5d9;
+
+    --cream: #f7f4eb;
+    --white: #ffffff;
+
+    --text-dark: #1d2925;
+    --text-light: #68766f;
+
+    --border: #dce5e0;
+
+    --shadow:
+        0 18px 55px rgba(21, 57, 44, 0.20);
+
+    --small-shadow:
+        0 5px 18px rgba(21, 57, 44, 0.08);
+}
+
+
+/* ---------------------------------------------------------
+   BODY
+--------------------------------------------------------- */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    background: #f5f6f3;
+    color: var(--text-dark);
+
+    min-height: 100vh;
+}
+
+
+/* =========================================================
+   DEMO TOURISM WEBSITE
+   ========================================================= */
+
+.demo-page {
+    min-height: 100vh;
+}
+
+
+/* ---------------------------------------------------------
+   WEBSITE HEADER
+--------------------------------------------------------- */
+
+.demo-header {
+    height: 84px;
+
+    padding: 0 7%;
+
+    background: var(--white);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom:
+        1px solid #e8ece9;
+}
+
+
+/* Brand */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.brand-mark {
+    width: 48px;
+    height: 48px;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--green-dark),
+            var(--green)
+        );
+
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-weight: 800;
+    font-size: 14px;
+
+    letter-spacing: 1px;
+}
+
+.brand h1 {
+    font-size: 20px;
+    color: var(--green-dark);
+}
+
+.brand p {
+    margin-top: 3px;
+
+    color: var(--text-light);
+
+    font-size: 12px;
+}
+
+
+/* Navigation */
+
+.demo-header nav {
+    display: flex;
+    gap: 30px;
+}
+
+.demo-header nav a {
+    color: #394a43;
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: color 0.2s ease;
+}
+
+.demo-header nav a:hover {
+    color: var(--green);
+}
+
+
+/* ---------------------------------------------------------
+   HERO
+--------------------------------------------------------- */
+
+.demo-content {
+    min-height:
+        calc(100vh - 84px);
+}
+
+.hero {
+    min-height: 560px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 70px 8%;
+
+    background:
+        radial-gradient(
+            circle at 80% 30%,
+            rgba(255, 255, 255, 0.10),
+            transparent 30%
+        ),
+        linear-gradient(
+            120deg,
+            #103b2b 0%,
+            #176247 55%,
+            #338061 100%
+        );
+
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::after {
+    content: "";
+
+    position: absolute;
+
+    width: 430px;
+    height: 430px;
+
+    right: -100px;
+    bottom: -170px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(255, 255, 255, 0.055);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    max-width: 650px;
+
+    color: white;
+}
+
+.eyebrow {
+    display: inline-block;
+
+    margin-bottom: 16px;
+
+    color: #f4cf70;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero h2 {
+    max-width: 650px;
+
+    margin-bottom: 20px;
+
+    font-size: 52px;
+
+    line-height: 1.08;
+
+    letter-spacing: -1.5px;
+}
+
+.hero p {
+    max-width: 560px;
+
+    color:
+        rgba(255, 255, 255, 0.86);
+
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.explore-button {
+    margin-top: 28px;
+
+    padding: 13px 22px;
+
+    border: 0;
+    border-radius: 8px;
+
+    background: var(--accent);
+
+    color: #17251f;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease;
+}
+
+.explore-button:hover {
+    transform: translateY(-2px);
+
+    background: #f0b43d;
+}
+
+
+/* =========================================================
+   FLOATING CHAT LAUNCHER
+   ========================================================= */
+
+.chat-launcher {
+    position: fixed;
+
+    right: 28px;
+    bottom: 28px;
+
+    width: 64px;
+    height: 64px;
+
+    border: none;
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--green-dark),
+            var(--green)
+        );
+
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 27px;
+
+    cursor: pointer;
+
+    z-index: 999;
+
+    box-shadow:
+        0 12px 30px
+        rgba(18, 61, 45, 0.32);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.chat-launcher:hover {
+    transform:
+        translateY(-3px)
+        scale(1.03);
+
+    box-shadow:
+        0 16px 35px
+        rgba(18, 61, 45, 0.38);
+}
+
+.chat-icon {
+    line-height: 1;
+}
+
+
+/* =========================================================
+   CHAT WINDOW
+   ========================================================= */
+
+.chat-widget {
+    position: fixed;
+
+    right: 28px;
+    bottom: 105px;
+
+    width: 410px;
+    height: 650px;
+
+    max-height:
+        calc(100vh - 140px);
+
+    background: white;
+
+    border:
+        1px solid
+        rgba(25, 107, 73, 0.12);
+
+    border-radius: 22px;
+
+    overflow: hidden;
+
+    display: none;
+    flex-direction: column;
+
+    z-index: 1000;
+
+    box-shadow: var(--shadow);
+}
+
+.chat-widget.open {
+    display: flex;
+
+    animation:
+        chatOpen 0.22s ease;
+}
+
+@keyframes chatOpen {
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(12px)
+            scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+
+/* =========================================================
+   CHAT HEADER
+   ========================================================= */
+
+.chat-header {
+    background:
+        linear-gradient(
+            135deg,
+            #123d2d,
+            #17664a
+        );
+
+    color: white;
+
+    padding: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    flex-shrink: 0;
+}
+
+.assistant-identity {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+}
+
+.assistant-avatar {
+    width: 44px;
+    height: 44px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: #f1bc45;
+
+    color: var(--green-dark);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-weight: 800;
+    font-size: 13px;
+
+    border:
+        2px solid
+        rgba(255, 255, 255, 0.80);
+}
+
+.assistant-identity h2 {
+    color: white;
+
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.status {
+    margin-top: 5px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 6px;
+
+    color:
+        rgba(255, 255, 255, 0.80);
+
+    font-size: 11px;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background: #73e0a5;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(115, 224, 165, 0.13);
+}
+
+.icon-button {
+    width: 34px;
+    height: 34px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: transparent;
+
+    color: white;
+
+    font-size: 28px;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition:
+        background 0.2s ease;
+}
+
+.icon-button:hover {
+    background:
+        rgba(255, 255, 255, 0.10);
+}
+
+
+/* =========================================================
+   PROTOTYPE INFORMATION BAR
+   ========================================================= */
+
+.prototype-notice {
+    flex-shrink: 0;
+
+    background: #fff8e4;
+
+    color: #715a22;
+
+    padding: 8px 15px;
+
+    font-size: 10.5px;
+    line-height: 1.4;
+
+    border-bottom:
+        1px solid #f2e3b8;
+}
+
+
+/* =========================================================
+   MESSAGE AREA
+   ========================================================= */
+
+.chat-messages {
+    flex: 1;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    padding: 20px 17px 18px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #fbfcfa 0%,
+            #f6f8f6 100%
+        );
+
+    scroll-behavior: smooth;
+}
+
+.chat-messages::-webkit-scrollbar {
+    width: 6px;
+}
+
+.chat-messages::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.chat-messages::-webkit-scrollbar-thumb {
+    background: #cbd7d0;
+
+    border-radius: 10px;
+}
+
+
+/* ---------------------------------------------------------
+   MESSAGE ROW
+--------------------------------------------------------- */
+
+.message-row {
+    display: flex;
+
+    gap: 8px;
+
+    margin-bottom: 14px;
+}
+
+.bot-row {
+    align-items: flex-end;
+}
+
+.user-row {
+    justify-content: flex-end;
+}
+
+.small-avatar {
+    width: 28px;
+    height: 28px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: var(--green-dark);
+
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 9px;
+    font-weight: 700;
+}
+
+
+/* ---------------------------------------------------------
+   MESSAGE BUBBLES
+--------------------------------------------------------- */
+
+.message {
+    max-width: 82%;
+
+    padding: 12px 14px;
+
+    font-size: 13px;
+    line-height: 1.55;
+
+    word-break: break-word;
+}
+
+.bot-message {
+    background: white;
+
+    border:
+        1px solid #e3e9e5;
+
+    border-radius:
+        6px 16px 16px 16px;
+
+    color: #304039;
+
+    box-shadow:
+        0 3px 10px
+        rgba(25, 62, 46, 0.05);
+}
+
+.user-message {
+    background:
+        linear-gradient(
+            135deg,
+            var(--green),
+            var(--green-dark)
+        );
+
+    color: white;
+
+    border-radius:
+        16px 6px 16px 16px;
+
+    box-shadow:
+        0 3px 10px
+        rgba(25, 62, 46, 0.10);
+}
+
+.message p + p {
+    margin-top: 7px;
+}
+
+.message .hello {
+    color: var(--green-dark);
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-weight: 800;
+    font-size: 17px;
+    letter-spacing: 0.2px;
+}
+
+.message .hello span {
+    font-family: "Segoe UI Emoji", "Apple Color Emoji", sans-serif;
+    font-style: normal;
+}
+
+
+/* =========================================================
+   QUICK ACTIONS
+   ========================================================= */
+
+.quick-actions {
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 9px;
+
+    margin:
+        4px 0
+        16px 36px;
+}
+
+.quick-action {
+    min-height: 62px;
+
+    padding: 10px;
+
+    border:
+        1px solid #dce6e1;
+
+    border-radius: 12px;
+
+    background: white;
+
+    color: var(--green-dark);
+
+    font-size: 11.5px;
+    font-weight: 700;
+    line-height: 1.3;
+
+    cursor: pointer;
+
+    display: flex;
+    gap: 8px;
+    align-items: center;
+
+    text-align: left;
+
+    box-shadow:
+        0 2px 8px
+        rgba(18, 61, 45, 0.035);
+
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.quick-action:hover {
+    border-color: #83ad99;
+
+    background: #f3faf6;
+
+    transform:
+        translateY(-1px);
+}
+
+.quick-action span:first-child {
+    flex: 0 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--green);
+}
+
+
+/* =========================================================
+   SUGGESTIONS
+   ========================================================= */
+
+.assistant-hint {
+    margin-left: 36px;
+
+    color: var(--text-light);
+
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.text-suggestion {
+    border: none;
+
+    background: transparent;
+
+    color: var(--green);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.text-suggestion:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================================
+   TYPING INDICATOR
+   ========================================================= */
+
+.typing-indicator {
+    margin:
+        0 0
+        10px 55px;
+
+    display: flex;
+
+    gap: 4px;
+
+    width: fit-content;
+
+    padding: 9px 12px;
+
+    border-radius: 14px;
+
+    background: #edf2ef;
+}
+
+.typing-indicator span {
+    width: 6px;
+    height: 6px;
+
+    border-radius: 50%;
+
+    background: #71817a;
+
+    animation:
+        typing 1.2s infinite;
+}
+
+.typing-indicator span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.typing-indicator span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes typing {
+
+    0%,
+    60%,
+    100% {
+        opacity: 0.3;
+
+        transform:
+            translateY(0);
+    }
+
+    30% {
+        opacity: 1;
+
+        transform:
+            translateY(-3px);
+    }
+}
+
+.hidden {
+    display: none !important;
+}
+
+
+/* =========================================================
+   CHAT FOOTER
+   ========================================================= */
+
+.chat-footer {
+    flex-shrink: 0;
+
+    padding:
+        12px 14px 10px;
+
+    background: white;
+
+    border-top:
+        1px solid #e4e9e6;
+}
+
+.chat-form {
+    display: flex;
+    align-items: center;
+
+    background: #f4f6f4;
+
+    border:
+        1px solid #dce2df;
+
+    border-radius: 14px;
+
+    padding: 5px;
+
+    transition:
+        border 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.chat-form:focus-within {
+    border-color: #569276;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(25, 107, 73, 0.08);
+}
+
+.chat-form input {
+    flex: 1;
+
+    min-width: 0;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    padding: 10px;
+
+    color: var(--text-dark);
+
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.chat-form input::placeholder {
+    color: #909b96;
+}
+
+.chat-form input:disabled {
+    cursor: not-allowed;
+
+    opacity: 0.65;
+}
+
+.send-button {
+    width: 38px;
+    height: 38px;
+
+    flex-shrink: 0;
+
+    border: none;
+    border-radius: 10px;
+
+    background: var(--green-dark);
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 15px;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.send-button:hover {
+    background: var(--green);
+
+    transform:
+        translateX(1px);
+}
+
+.send-button:disabled {
+    cursor: not-allowed;
+
+    opacity: 0.50;
+
+    transform: none;
+}
+
+.chat-disclaimer {
+    margin-top: 7px;
+
+    color: #839089;
+
+    font-size: 9.5px;
+
+    text-align: center;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================================
+   STRUCTURED CHAT RESPONSES
+   ========================================================= */
+
+.response-heading {
+    margin-bottom: 8px;
+
+    color: var(--green-dark);
+
+    font-size: 15px;
+}
+
+.response-subheading {
+    margin-top: 13px;
+    margin-bottom: 5px;
+
+    color: var(--green-dark);
+
+    font-size: 12px;
+}
+
+
+/* ---------------------------------------------------------
+   LISTS
+--------------------------------------------------------- */
+
+.response-list {
+    margin:
+        10px 0
+        8px 19px;
+}
+
+.response-list li {
+    margin-bottom: 7px;
+
+    padding-left: 2px;
+}
+
+
+/* =========================================================
+   CANCELLATION POLICY
+   ========================================================= */
+
+.policy-box {
+    margin-top: 8px;
+
+    border:
+        1px solid #e0e7e3;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    background: white;
+}
+
+.policy-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    gap: 12px;
+
+    padding: 8px 10px;
+
+    font-size: 11px;
+
+    border-bottom:
+        1px solid #edf1ef;
+}
+
+.policy-row:last-child {
+    border-bottom: 0;
+}
+
+.policy-row span {
+    flex: 1;
+}
+
+.policy-row strong {
+    color: #a15421;
+
+    white-space: nowrap;
+}
+
+.info-note {
+    margin-top: 11px;
+
+    padding: 9px 10px;
+
+    background: #fff7dc;
+
+    color: #705a25;
+
+    border-radius: 9px;
+
+    font-size: 10.5px;
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   CONTACT
+   ========================================================= */
+
+.contact-card {
+    margin-top: 10px;
+
+    border-top:
+        1px solid #e4e9e6;
+}
+
+.contact-item {
+    display: flex;
+    flex-direction: column;
+
+    gap: 2px;
+
+    padding: 8px 0;
+
+    border-bottom:
+        1px solid #edf1ef;
+
+    word-break: break-word;
+}
+
+.contact-label {
+    color: #75837d;
+
+    font-size: 9px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.6px;
+}
+
+
+/* =========================================================
+   OFFICIAL-LINK BUTTON
+   ========================================================= */
+
+.official-link {
+    display: inline-block;
+
+    margin-top: 12px;
+
+    padding: 9px 12px;
+
+    background: var(--green-light);
+
+    color: var(--green-dark);
+
+    border-radius: 8px;
+
+    text-decoration: none;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.official-link:hover {
+    background: #dcefe5;
+
+    transform:
+        translateY(-1px);
+}
+
+
+/* =========================================================
+   HOTEL CARDS
+   ========================================================= */
+
+.hotel-container {
+    margin-top: 10px;
+
+    display: grid;
+
+    gap: 10px;
+}
+
+.hotel-card {
+    padding: 11px;
+
+    border:
+        1px solid #dfe7e2;
+
+    border-left:
+        3px solid var(--green);
+
+    border-radius: 10px;
+
+    background: #fbfdfb;
+
+    box-shadow:
+        0 2px 7px
+        rgba(18, 61, 45, 0.035);
+}
+
+.hotel-card h4 {
+    margin-bottom: 4px;
+
+    color: var(--green-dark);
+
+    font-size: 12.5px;
+}
+
+.hotel-location,
+.hotel-facilities,
+.hotel-phone {
+    margin-top: 4px !important;
+
+    color: #67766f;
+
+    font-size: 10.5px;
+}
+
+.hotel-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    margin-top: 7px;
+
+    font-size: 10.5px;
+}
+
+.hotel-price {
+    color: var(--green-dark);
+
+    font-weight: 800;
+}
+
+.price-note {
+    margin-top: 6px !important;
+
+    padding-top: 6px;
+
+    border-top:
+        1px dashed #dde5e1;
+
+    color: #7d8984;
+
+    font-size: 9px;
+    line-height: 1.4;
+}
+
+
+/* =========================================================
+   PROTOTYPE LIMITATION RESPONSE
+   ========================================================= */
+
+.prototype-badge {
+    display: inline-block;
+
+    margin-bottom: 7px;
+
+    padding: 4px 7px;
+
+    background: #fff0c8;
+
+    color: #725716;
+
+    border-radius: 5px;
+
+    font-size: 9px;
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.4px;
+}
+
+
+/* =========================================================
+   RESPONSE SUGGESTIONS
+   ========================================================= */
+
+.response-actions {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 6px;
+
+    margin-top: 10px;
+}
+
+.response-button {
+    padding: 6px 8px;
+
+    border:
+        1px solid #cfe0d7;
+
+    border-radius: 7px;
+
+    background: white;
+
+    color: var(--green);
+
+    font-size: 9.5px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.response-button:hover {
+    background: var(--green-light);
+
+    border-color: #9dc4b1;
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .demo-header {
+        padding:
+            0 5%;
+    }
+
+    .demo-header nav {
+        gap: 18px;
+    }
+
+    .hero {
+        padding:
+            60px 6%;
+    }
+
+    .hero h2 {
+        font-size: 45px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 650px) {
+
+    .demo-header {
+        height: 72px;
+
+        padding:
+            0 18px;
+    }
+
+    .brand-mark {
+        width: 42px;
+        height: 42px;
+    }
+
+    .brand h1 {
+        font-size: 17px;
+    }
+
+    .brand p {
+        font-size: 10px;
+    }
+
+    .demo-header nav {
+        display: none;
+    }
+
+    .demo-content {
+        min-height:
+            calc(100vh - 72px);
+    }
+
+    .hero {
+        min-height:
+            calc(100vh - 72px);
+
+        padding:
+            55px 24px;
+    }
+
+    .hero h2 {
+        font-size: 38px;
+
+        letter-spacing: -1px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+
+    /* Full mobile chatbot */
+
+    .chat-widget {
+        right: 10px;
+        bottom: 88px;
+
+        width:
+            calc(100vw - 20px);
+
+        height:
+            calc(100vh - 110px);
+
+        max-height: none;
+
+        border-radius: 18px;
+    }
+
+    .chat-launcher {
+        right: 18px;
+        bottom: 18px;
+
+        width: 58px;
+        height: 58px;
+    }
+
+    .chat-header {
+        padding: 14px;
+    }
+
+    .assistant-avatar {
+        width: 40px;
+        height: 40px;
+    }
+
+    .assistant-identity h2 {
+        font-size: 14px;
+    }
+
+    .chat-messages {
+        padding:
+            17px 13px;
+    }
+
+    .message {
+        max-width: 86%;
+    }
+
+    .quick-actions {
+        margin-left: 35px;
+
+        grid-template-columns:
+            1fr;
+    }
+
+    .assistant-hint {
+        margin-left: 35px;
+    }
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 380px) {
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .chat-widget {
+        right: 5px;
+
+        width:
+            calc(100vw - 10px);
+    }
+
+    .message {
+        max-width: 90%;
+    }
+}
+.hotel-detail-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 8px;
+    padding: 7px 0;
+    border-top: 1px solid #edf1ef;
+    font-size: 11px;
+}
+
+.hotel-detail-row span {
+    color: #68766f;
+}
+
+.hotel-detail-row strong {
+    color: #123d2d;
+    font-size: 12px;
+}
+
+.chat-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.chat-header-actions svg {
+    display: block;
+    pointer-events: none;
+}
+
+.header-action-button {
+    width: 32px;
+    height: 32px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: transparent;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 20px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.header-action-button:hover {
+    background:
+        rgba(255, 255, 255, 0.12);
+
+    transform: rotate(-20deg);
+}
+
+.initial-chat-content {
+    display: contents;
+}
+/* =========================================================
+   HOTEL COMPARISON
+========================================================= */
+
+.comparison-scroll {
+    width: 100%;
+    margin-top: 12px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+}
+
+.comparison-scroll::-webkit-scrollbar {
+    height: 5px;
+}
+
+.comparison-scroll::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.comparison-scroll::-webkit-scrollbar-thumb {
+    background: #c7d7cf;
+    border-radius: 10px;
+}
+
+
+.comparison-grid {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(190px, 1fr);
+    gap: 10px;
+
+    min-width: 100%;
+}
+
+
+/* Individual hotel comparison card */
+
+.comparison-card {
+    background: #ffffff;
+
+    border: 1px solid #dce6e1;
+    border-top: 3px solid #196b49;
+
+    border-radius: 12px;
+
+    padding: 12px;
+
+    box-shadow:
+        0 3px 10px
+        rgba(18, 61, 45, 0.05);
+}
+
+
+.comparison-card h4 {
+    color: #123d2d;
+
+    font-size: 12.5px;
+    line-height: 1.4;
+
+    margin-bottom: 5px;
+}
+
+
+.comparison-location {
+    color: #68766f;
+
+    font-size: 10px;
+
+    margin-bottom: 8px;
+}
+
+
+/* Comparison fields */
+
+.comparison-field {
+    padding: 8px 0;
+
+    border-top:
+        1px solid #edf1ef;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+
+.comparison-label {
+    color: #78867f;
+
+    font-size: 8.5px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.5px;
+}
+
+
+.comparison-value {
+    color: #263a31;
+
+    font-size: 10.5px;
+    line-height: 1.45;
+
+    word-break: break-word;
+}
+
+
+.comparison-price {
+    color: #196b49;
+
+    font-size: 12px;
+
+    font-weight: 800;
+}
+
+
+/* ---------------------------------------------------------
+   FACTUAL OBSERVATIONS
+--------------------------------------------------------- */
+
+.comparison-observations {
+    margin-top: 12px;
+
+    padding: 10px;
+
+    background: #edf7f1;
+
+    border:
+        1px solid #d3e7dc;
+
+    border-radius: 10px;
+}
+
+
+.comparison-observations h4 {
+    margin-bottom: 6px;
+
+    color: #123d2d;
+
+    font-size: 11px;
+}
+
+
+.comparison-observations ul {
+    margin-left: 16px;
+}
+
+
+.comparison-observations li {
+    margin-bottom: 5px;
+
+    color: #465950;
+
+    font-size: 10px;
+    line-height: 1.45;
+}
+
+
+.comparison-observations li:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ---------------------------------------------------------
+   COMPARISON DISCLAIMER
+--------------------------------------------------------- */
+
+.comparison-disclaimer {
+    margin-top: 10px;
+
+    padding: 9px 10px;
+
+    background: #fff7dc;
+
+    color: #705a25;
+
+    border:
+        1px solid #f2e2aa;
+
+    border-radius: 9px;
+
+    font-size: 9.5px;
+    line-height: 1.5;
+}
+
+
+/* ---------------------------------------------------------
+   COMPARE HELP BADGE
+--------------------------------------------------------- */
+
+.comparison-badge {
+    display: inline-block;
+
+    margin-bottom: 7px;
+
+    padding: 4px 8px;
+
+    background: #e5f3eb;
+
+    color: #166044;
+
+    border:
+        1px solid #c9e3d5;
+
+    border-radius: 6px;
+
+    font-size: 9px;
+    font-weight: 800;
+
+    letter-spacing: 0.4px;
+
+    text-transform: uppercase;
+}
+
+
+/* ---------------------------------------------------------
+   EMPHASIZE COMPARE QUICK ACTION
+--------------------------------------------------------- */
+
+.compare-action {
+    border-color: #bcd9ca;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #eef8f2
+        );
+}
+
+
+.compare-action:hover {
+    border-color: #69a485;
+
+    background: #e9f6ef;
+}
+
+
+/* ---------------------------------------------------------
+   MOBILE COMPARISON
+--------------------------------------------------------- */
+
+@media (max-width: 650px) {
+
+    .comparison-grid {
+        grid-auto-columns:
+            minmax(175px, 82%);
+    }
+
+    .comparison-card {
+        padding: 10px;
+    }
+}
+/* =========================================================
+   FIND A HOTEL
+========================================================= */
+
+.finder-criteria {
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+    padding: 9px;
+
+    background: #f1f8f4;
+
+    border:
+        1px solid #d7e9df;
+
+    border-radius: 10px;
+}
+
+.finder-criteria h4 {
+    margin-bottom: 7px;
+
+    color: #123d2d;
+
+    font-size: 10.5px;
+}
+
+.finder-filter-badge {
+    display: inline-block;
+
+    margin:
+        0 5px 5px 0;
+
+    padding: 5px 7px;
+
+    background: white;
+
+    border:
+        1px solid #cfe2d7;
+
+    border-radius: 20px;
+
+    color: #196b49;
+
+    font-size: 9px;
+    font-weight: 700;
+}
+
+.finder-hotel-card {
+    border-left:
+        3px solid #e7a523;
+}
+
+.finder-disclaimer {
+    margin-top: 11px;
+
+    padding: 9px 10px;
+
+    background: #fff7dc;
+
+    border:
+        1px solid #f1dfa1;
+
+    border-radius: 9px;
+
+    color: #705a25;
+
+    font-size: 9.5px;
+    line-height: 1.5;
+}
+
+.finder-badge {
+    display: inline-block;
+
+    margin-bottom: 7px;
+
+    padding: 4px 8px;
+
+    background: #fff2ce;
+
+    border:
+        1px solid #ecd99f;
+
+    border-radius: 6px;
+
+    color: #745919;
+
+    font-size: 9px;
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.4px;
+}
+
+/* =========================================================
+   OPTIONAL ANSWER FEEDBACK
+========================================================= */
+
+.answer-feedback {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 6px;
+
+    margin-top: 12px;
+    padding-top: 8px;
+
+    border-top: 1px solid #edf1ef;
+}
+
+.feedback-label {
+    color: #78867f;
+    font-size: 10px;
+    margin-right: 3px;
+}
+
+.feedback-button {
+    width: 28px;
+    height: 28px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f6f8f6;
+
+    border: 1px solid #e0e8e3;
+    border-radius: 8px;
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.feedback-button:hover {
+    background: #e8f4ee;
+    border-color: #a7cbb7;
+    transform: translateY(-1px);
+}
+
+.feedback-button.selected {
+    background: #dff2e7;
+    border-color: #196b49;
+}
+
+.feedback-status {
+    color: #196b49;
+    font-size: 9px;
+    line-height: 1.4;
+}
+
+/* =========================================================
+   GUIDED HOTEL FINDER
+========================================================= */
+
+.guided-finder-message {
+    max-width: 88%;
+}
+
+.guided-finder-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 12px;
+}
+
+.guided-finder-option {
+    padding: 8px 11px;
+
+    background: #ffffff;
+    color: #196b49;
+
+    border: 1px solid #c9dfd2;
+    border-radius: 9px;
+
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.guided-finder-option:hover:not(:disabled) {
+    background: #e8f4ee;
+    border-color: #77ac8d;
+}
+
+.guided-finder-option.selected {
+    background: #196b49;
+    border-color: #196b49;
+    color: #ffffff;
+}
+
+.guided-finder-option:disabled {
+    cursor: default;
+    opacity: 0.65;
+}
+
+.guided-finder-option.selected:disabled {
+    opacity: 1;
+}
+
+@media (max-width: 650px) {
+    .guided-finder-message {
+        max-width: 94%;
+    }
+
+    .guided-finder-option {
+        font-size: 10.5px;
+        padding: 8px 10px;
+    }
+}
+
+/* =========================================================
+   JTDC HOTEL PHOTO CARDS
+========================================================= */
+
+.hotel-photo-wrapper {
+    width: 100%;
+    margin-bottom: 10px;
+    overflow: hidden;
+    border-radius: 9px;
+    background: #edf2ee;
+}
+
+.hotel-photo {
+    display: block;
+    width: 100%;
+    height: 125px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 9px;
+}
+
+.comparison-card .hotel-photo {
+    height: 115px;
+}
+
+.finder-hotel-card .hotel-photo {
+    height: 135px;
+}
+
+@media (max-width: 650px) {
+    .hotel-photo {
+        height: 115px;
+    }
+
+    .comparison-card .hotel-photo {
+        height: 105px;
+    }
+}
+
+/* =========================================================
+   SMART HOTEL COMPARISON SUMMARY
+========================================================= */
+
+.smart-comparison-summary {
+    margin-top: 14px;
+    padding: 11px;
+    background: #f2f8f4;
+    border: 1px solid #d7e8dd;
+    border-radius: 12px;
+}
+
+.smart-summary-heading {
+    margin-bottom: 10px;
+    color: #123d2d;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.smart-summary-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.smart-summary-card {
+    padding: 10px;
+    background: #ffffff;
+    border: 1px solid #e0e9e3;
+    border-radius: 9px;
+}
+
+.smart-summary-title {
+    margin-bottom: 6px;
+    color: #68766f;
+    font-size: 9px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.smart-summary-value {
+    display: block;
+    margin-bottom: 5px;
+    color: #123d2d;
+    font-size: 12px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.smart-summary-detail {
+    color: #75837d;
+    font-size: 9px;
+    line-height: 1.5;
+}
+
+@media (max-width: 650px) {
+    .smart-summary-grid {
+        grid-template-columns: 1fr;
+    }
+}

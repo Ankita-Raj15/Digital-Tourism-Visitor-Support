@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Jharkhand Tourism Digital Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="home" class="demo-page">
+
+        <header class="demo-header">
+
+            <div class="brand">
+
+                <div class="brand-mark">
+                    JH
+                </div>
+
+                <div>
+                    <h1>Jharkhand Tourism</h1>
+                    <p>Explore. Experience. Discover.</p>
+                </div>
+
+            </div>
+
+            <nav>
+
+                <a href="#home" id="navHome">
+                    Home
+                </a>
+
+                <a href="#" id="navDestinations">
+                    Destinations
+                </a>
+
+                <a href="#" id="navHotels">
+                    Hotels
+                </a>
+
+                <a href="#" id="navCompare">
+                    Compare Hotels
+                </a>
+
+                <a href="#" id="navExperiences">
+                    Experiences
+                </a>
+
+                <a href="#" id="navContact">
+                    Contact
+                </a>
+
+            </nav>
+
+        </header>
+
+
+        <main class="demo-content">
+
+            <section class="hero">
+
+                <div class="hero-content">
+
+                    <span class="eyebrow">
+                        JTDC DIGITAL VISITOR SUPPORT PROTOTYPE
+                    </span>
+
+                    <h2>
+                        Your digital guide to JTDC tourism services
+                    </h2>
+
+                    <p>
+                        Explore verified JTDC hotel information,
+                        discover properties using guided filters,
+                        compare hotels, understand booking procedures,
+                        review cancellation and refund guidance,
+                        and access official JTDC support information.
+                    </p>
+
+                    <button
+                        type="button"
+                        class="explore-button"
+                        id="exploreJharkhand"
+                    >
+                        Ask the Tourism Assistant
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- Floating chatbot button -->
+
+    <button
+        id="chatLauncher"
+        class="chat-launcher"
+        type="button"
+        aria-label="Open Jharkhand Tourism Assistant"
+    >
+        <span class="chat-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.4 8.4 0 0 1-9 8.35 9.8 9.8 0 0 1-3.45-.62L3 21l1.77-4.16A8.35 8.35 0 0 1 3 11.5C3 6.81 7.03 3 12 3s9 3.81 9 8.5Z"></path>
+                <path d="M8.5 12h.01M12 12h.01M15.5 12h.01"></path>
+            </svg>
+        </span>
+    </button>
+
+
+    <!-- Chatbot window -->
+
+    <section
+        id="chatWidget"
+        class="chat-widget"
+        aria-label="Jharkhand Tourism Assistant"
+    >
+
+        <header class="chat-header">
+
+            <div class="assistant-identity">
+
+                <div class="assistant-avatar">
+                    JH
+                </div>
+
+                <div>
+
+                    <h2>
+                        Jharkhand Tourism Assistant
+                    </h2>
+
+                    <div class="status">
+
+                        <span class="status-dot"></span>
+
+                        Digital Visitor Support Prototype
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="chat-header-actions">
+
+                <button
+                    id="newChatButton"
+                    class="header-action-button"
+                    type="button"
+                    aria-label="Start a new chat"
+                    title="New Chat"
+                >
+                    <!-- SVG icon for refresh -->
+                    <svg
+                        aria-hidden="true"
+                        viewBox="0 0 24 24"
+                        width="18"
+                        height="18"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                    >
+                        <path d="M20 11a8.1 8.1 0 1 0-2.3 6.3"></path>
+                        <path d="M20 4v7h-7"></path>
+                    </svg>
+                </button>
+
+                <button
+                    id="closeChat"
+                    class="icon-button"
+                    type="button"
+                    aria-label="Close chat"
+                    title="Close"
+                >
+                    <svg
+                        aria-hidden="true"
+                        viewBox="0 0 24 24"
+                        width="17"
+                        height="17"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2.2"
+                        stroke-linecap="round"
+                    >
+                        <path d="M6 6l12 12"></path>
+                        <path d="M18 6L6 18"></path>
+                    </svg>
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <div class="prototype-notice">
+            Demonstration prototype Â· Responses use verified data included in this prototype.
+        </div>
+
+
+        <div
+            id="chatMessages"
+            class="chat-messages"
+            aria-live="polite"
+        >
+
+            <div
+                id="initialChatContent"
+                class="initial-chat-content"
+            >
+
+                <div class="message-row bot-row">
+
+                    <div class="small-avatar">
+                        JH
+                    </div>
+
+                    <div class="message bot-message">
+
+                        <p class="hello">Johar! <span aria-hidden="true">👋</span></p>
+
+                        <p>
+                            Welcome to the Jharkhand Tourism Assistant.
+                        </p>
+
+                        <p>
+                            I can help you explore verified JTDC hotels,
+                            find properties using guided filters,
+                            compare hotels, understand booking procedures,
+                            review cancellation and refund information,
+                            and contact JTDC.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Quick actions -->
+
+                <div class="quick-actions">
+
+                    <button
+                        type="button"
+                        class="quick-action"
+                        data-question="Show JTDC hotels"
+                    >
+                        <span aria-hidden="true">
+                            <svg
+                                viewBox="0 0 24 24"
+                                width="20"
+                                height="20"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            >
+                                <path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6M8 10h.01M12 10h.01M16 10h.01"></path>
+                            </svg>
+                        </span>
+                        <span>Explore JTDC Hotels</span>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="quick-action compare-action"
+                        data-question="Compare Patratu hotels"
+                    >
+                        <span aria-hidden="true">
+                            <svg
+                                viewBox="0 0 24 24"
+                                width="20"
+                                height="20"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            >
+                                <path d="M7 7h11l-3-3M18 7l-3 3M17 17H6l3 3M6 17l3-3"></path>
+                            </svg>
+                        </span>
+                        <span>Compare Hotels</span>
+                    </button>
+
+
+                    <!-- Guided Hotel Finder -->
+
+                    <button
+                        type="button"
+                        class="quick-action finder-action"
+                        data-action="guided-finder"
+                    >
+                        <span aria-hidden="true">
+                            <svg
+                                viewBox="0 0 24 24"
+                                width="20"
+                                height="20"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            >
+                                <circle cx="12" cy="12" r="8"></circle>
+                                <circle cx="12" cy="12" r="3"></circle>
+                                <path d="M12 2v3M12 19v3M2 12h3M19 12h3"></path>
+                            </svg>
+                        </span>
+                        <span>Find a Hotel for Me</span>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="quick-action"
+                        data-question="How do I book a hotel?"
+                    >
+                        <span aria-hidden="true">
+                            <svg
+                                viewBox="0 0 24 24"
+                                width="20"
+                                height="20"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            >
+                                <rect x="3" y="5" width="18" height="16" rx="2"></rect>
+                                <path d="M16 3v4M8 3v4M3 10h18M8 14h3M8 17h6"></path>
+                            </svg>
+                        </span>
+                        <span>Hotel Booking</span>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="quick-action"
+                        data-question="What is the cancellation policy?"
+                    >
+                        <span aria-hidden="true">
+                            <svg
+                                viewBox="0 0 24 24"
+                                width="20"
+                                height="20"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            >
+                                <path d="M9 14L4 9l5-5M4 9h10a6 6 0 0 1 6 6v4"></path>
+                            </svg>
+                        </span>
+                        <span>Cancellation &amp; Refund</span>
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="quick-action"
+                        data-question="Contact JTDC"
+                    >
+                        <span aria-hidden="true">
+                            <svg
+                                viewBox="0 0 24 24"
+                                width="20"
+                                height="20"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            >
+                                <path d="M7 3H4a1 1 0 0 0-1 1c0 9.39 7.61 17 17 17a1 1 0 0 0 1-1v-3l-5-1-1.5 2.5a13.5 13.5 0 0 1-8-8L9 8l-1-5Z"></path>
+                            </svg>
+                        </span>
+                        <span>Contact JTDC</span>
+                    </button>
+                </div>
+
+
+                <!-- Suggested questions -->
+
+                <div class="assistant-hint">
+
+                    Try:
+
+                    <button
+                        type="button"
+                        class="text-suggestion"
+                        data-question="Patratu ke hotels compare karo"
+                    >
+                        “Patratu ke hotels compare karo”
+                    </button>
+
+                    <span> • </span>
+
+                    <button
+                        type="button"
+                        class="text-suggestion"
+                        data-question="Deoghar me ₹1500 tak hotel batao"
+                    >
+                        “Deoghar me ₹1500 tak hotel batao”
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Typing indicator -->
+
+        <div
+            id="typingIndicator"
+            class="typing-indicator hidden"
+        >
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+
+        <!-- Message input -->
+
+        <footer class="chat-footer">
+
+            <form
+                id="chatForm"
+                class="chat-form"
+            >
+
+                <input
+                    id="messageInput"
+                    type="text"
+                    autocomplete="off"
+                    maxlength="500"
+                    placeholder="Ask about JTDC hotels, booking..."
+                    aria-label="Ask Jharkhand Tourism Assistant"
+                >
+
+                <button
+                    id="sendButton"
+                    class="send-button"
+                    type="submit"
+                    aria-label="Send message"
+                >
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 2L9.5 14.5"></path>
+                        <path d="M22 2l-7 20-5.5-7.5L2 9l20-7Z"></path>
+                    </svg>
+                </button>
+            </form>
+
+            <p class="chat-disclaimer">
+                Live availability, date-specific rates, transactions and payments are not integrated.
+            </p>
+
+        </footer>
+
+    </section>
+
+
+    <!-- JavaScript files -->
+
+    <script src="hotel_images.js"></script>
+
+    <script src="script.js"></script>
+
+    <script src="feedback.js"></script>
+
+    <script src="guided_finder.js"></script>
+
+    <script src="hotel_photo_cards.js"></script>
+
+</body>
+
+</html>

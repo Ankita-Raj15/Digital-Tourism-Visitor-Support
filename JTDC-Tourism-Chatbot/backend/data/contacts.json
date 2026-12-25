@@ -1,0 +1,25 @@
+{
+  "organization": {
+    "name": "Jharkhand Tourism Development Corporation Ltd.",
+    "abbreviation": "JTDCL",
+    "address": "6th Floor, Premium Suite Building, JUPMI Campus, Plant Plaza Road, Dhurwa, Ranchi - 834004",
+    "official_email": "jtdcltd@gmail.com",
+    "support_email": "jtdclhelpdesk@gmail.com",
+    "support_phone": "+91 9102403884",
+    "official_website": "https://jtdcl.jharkhand.gov.in/"
+  },
+
+  "prototype_support": {
+    "live_agent_integration": false,
+    "ticket_creation": false,
+    "whatsapp_integration": false,
+    "actions_available": [
+      "Display JTDC contact information",
+      "Direct users to the official JTDC website",
+      "Provide the published support phone number",
+      "Provide the published support email"
+    ]
+  },
+
+  "source": "JTDC official website"
+}

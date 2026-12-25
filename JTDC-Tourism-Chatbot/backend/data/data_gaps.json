@@ -1,0 +1,76 @@
+{
+  "prototype_status": "JTDC Tourism Assistant Prototype",
+
+  "not_integrated": [
+    {
+      "feature": "Live room availability",
+      "message": "Live room availability is not integrated into this prototype. Please check the official JTDC booking system."
+    },
+    {
+      "feature": "Date-specific room pricing",
+      "message": "The prototype can show published JTDC price ranges where available, but cannot confirm the exact rate for selected dates."
+    },
+    {
+      "feature": "Hotel booking transaction",
+      "message": "Hotel booking is not completed inside this prototype. Please continue through the official JTDC booking system."
+    },
+    {
+      "feature": "Online payment",
+      "message": "The prototype does not process payments."
+    },
+    {
+      "feature": "Booking modification or cancellation transaction",
+      "message": "The prototype can explain the published JTDC cancellation policy but cannot modify or cancel a booking."
+    },
+    {
+      "feature": "Live refund status",
+      "message": "The prototype cannot check the status of a refund."
+    },
+    {
+      "feature": "Live events",
+      "message": "Current event information is not available in this prototype."
+    },
+    {
+      "feature": "Current tour packages and prices",
+      "message": "Current tour package details and prices are not available in this prototype."
+    },
+    {
+      "feature": "Vehicle booking and current vehicle tariffs",
+      "message": "Current vehicle booking and verified current vehicle tariffs are not integrated into this prototype."
+    },
+    {
+      "feature": "Live weather",
+      "message": "Live weather and forecasts are not integrated into this prototype."
+    },
+    {
+      "feature": "Maps and route calculation",
+      "message": "Live navigation, distance and travel-time calculation are not integrated into this prototype."
+    },
+    {
+      "feature": "CRM and support ticket creation",
+      "message": "The prototype does not create JTDC support tickets."
+    },
+    {
+      "feature": "Live agent transfer",
+      "message": "Direct live-agent transfer is not integrated into this prototype."
+    },
+    {
+      "feature": "WhatsApp integration",
+      "message": "WhatsApp integration is not part of the current prototype."
+    },
+    {
+      "feature": "User account login",
+      "message": "JTDC account login is not handled inside the prototype."
+    },
+    {
+      "feature": "OTP handling",
+      "message": "The chatbot will never request or handle a user's OTP."
+    }
+  ],
+
+  "unverified_information_rule": {
+    "allow_assumptions": false,
+    "allow_generated_facts": false,
+    "fallback_message": "I don't have verified JTDC information for that in the current prototype. Please check the official JTDC website or contact JTDC support."
+  }
+}
