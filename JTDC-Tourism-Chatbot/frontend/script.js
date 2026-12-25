@@ -4,7 +4,7 @@
 // Frontend API and response rendering
 
 // YAHAN APNA RENDER URL LIKHEIN (YOUR-APP ko badlein)
-const API_URL = "https://https://digital-tourism-visitor-support.onrender.com/api/chat";
+const API_URL = "https://digital-tourism-visitor-support.onrender.com/api/chat";
 
 const chatLauncher = document.getElementById("chatLauncher");
 const chatWidget = document.getElementById("chatWidget");
